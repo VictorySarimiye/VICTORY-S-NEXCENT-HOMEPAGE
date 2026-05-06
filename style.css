@@ -1,0 +1,631 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    width: 100%;
+}
+
+header{
+    width: 100%;
+    height: 100vh;
+    background-color: #F5F7FA;
+    padding: 0px 80px;
+}
+
+nav{
+    width: 100%;
+    height: 80px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav .logo-container img{
+    width: 150px;
+}
+
+nav .navlinks ul{
+    display: flex;
+    gap: 0px 49px;
+}
+
+nav .navlinks ul li{
+    list-style: none;
+}
+
+nav .navlinks ul li a{
+    color: black;
+    text-decoration: none;
+    font-family: sans-serif;
+}
+
+nav .navlinks ul li a:hover{
+    color:#4CAF4F;
+    border-bottom: 2px solid #4CAF4F;
+}
+
+nav .navlinks ul li a.active{
+    color:#4CAF4F;
+    border-bottom: 2px solid #4CAF4F;
+}
+
+nav .button-container{
+    display: flex;
+    gap: 0px 20px;
+}
+
+nav .button-container button{
+    background: none;
+    border: none;
+    color: #4CAF4F;
+    font-size: 15px;
+}
+
+nav .button-container .signup-container{
+    background-color: #4CAF4F;
+    color: white;
+    padding: 12px 18px;
+    border-radius: 5px;
+}
+
+.hero-section{
+    width: 100%;
+    height: 85vh;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.hero-section .content-container h1{
+    font-size: 4rem;
+    font-family: sans-serif;
+    color: rgb(96, 96, 96);
+}
+
+.hero-section .content-container h1 span{
+    color: #4CAF4F;
+}
+
+.hero-section .content-container p{
+    line-height: 60px;
+    font-size: 19px;
+    font-family: sans-serif;
+    color: grey;
+    font-weight: lighter;
+}
+
+.hero-section .content-container button{
+    width: 130px;
+    height: 55px;
+    background-color: #4CAF4F;
+    border: none;
+    color: white;
+    border-radius: 5px;
+    font-weight: lighter;
+    letter-spacing: 1px;
+    font-size: 16px;
+}
+
+.hero-section .image-container img{
+    width: 390px;
+}
+
+.toggle-container{
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0px 10px;
+}
+
+.toggle-container .circle{
+    background-color:#C8E6C9;
+    width: 11px;
+    height: 11px;
+    border-radius: 50%;
+}
+
+.toggle-container .circle.active{
+    background-color: #4CAF4F;
+}
+
+.section-1{
+    padding: 50px 80px;
+}
+
+.clients-container .clients{
+    text-align: center;
+}
+
+.clients-container .clients h2{
+    font-size: 2rem;
+    font-family: sans-serif;
+    color: rgb(96, 96, 96);
+    font-weight: 550;
+    letter-spacing: 0.7px;
+}
+
+.clients-container .clients p{
+    line-height: 60px;
+    font-size: 17px;
+    font-family: sans-serif;
+    color: grey;
+    font-weight: lighter;
+    word-spacing: 1px;
+}
+
+.clients-logos {
+    margin: 20px 0px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.clients-container .clients-logos img{
+    width: 50px;
+}
+
+.manage-container .manage{
+    text-align: center;
+}
+
+.manage-container .manage h2{
+    margin: 65px 0px 0px 0px;
+    font-size: 2.3rem;
+    font-family: sans-serif;
+    color: rgb(96, 96, 96);
+    font-weight: 550;
+    letter-spacing: 0.7px;
+}
+
+.manage-container .manage p{
+    line-height: 60px;
+    font-size: 19px;
+    font-family: sans-serif;
+    color: grey;
+    font-weight: lighter;
+}
+
+.manage-logo{
+    margin: 20px 0px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.manage-container .manage-logo img{
+    width: 300px;
+}
+
+.unseen-container {
+    display: flex;
+}
+
+.unseen-container .unseen{
+    margin: 0px 0px 0px 60px;
+}
+
+.unseen-container .unseen h2{
+    margin: 50px 0px 0px 0px;
+    font-size: 35px;
+    font-family: sans-serif;
+    color: rgb(96, 96, 96);
+    font-weight: 550;
+    letter-spacing: 0.7px;
+}
+
+.unseen-container .unseen p{
+    font-size: 14px;
+    font-family: sans-serif;
+    color: grey;
+    font-weight: lighter;
+    word-spacing: 0.5px;
+    margin: 12px 0px 0px 0px;
+    letter-spacing: 0.7px;
+}
+
+.unseen-container .unseen button{
+    margin: 35px 0px 0px 0px;
+    width: 140px;
+    height: 50px;
+    background-color: #4CAF4F;
+    border: none;
+    color: white;
+    border-radius: 5px;
+    font-weight: lighter;
+    letter-spacing: 1px;
+    font-size: 16px;
+}
+
+.unseen-container .unseen-logo img{
+    width: 400px;
+    margin: 50px 15px 0px 0px;
+}
+
+.section-2{
+    width: 100%;
+    height: 275px;
+    background-color: #F5F7FA;
+    padding: 50px 80px;
+}
+
+.section-2 .localbusiness-container{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.section-2 .localbusiness-container .localbusiness h2{
+    font-size: 2.2rem;
+    font-family: sans-serif;
+    color: rgb(96, 96, 96);
+}
+
+.section-2 .localbusiness-container .localbusiness h2 span{
+    color: #4CAF4F;
+}
+
+.section-2 .localbusiness-container .localbusiness p{
+    line-height: 40px;
+    font-size: 19px;
+    font-family: sans-serif;
+    color: grey;
+    font-weight: lighter;
+}
+
+.section-2 .localbusiness-container .localbusiness-logo1 .members-container{
+    display: flex;
+    margin: 0px 0px 40px 0px;
+}
+
+.section-2 .localbusiness-container .localbusiness-logo1 .members-container img{
+    width: 50px;
+    height: 45px;
+    margin: 0px 20px 0px 0px;
+}
+
+.section-2 .localbusiness-container .localbusiness-logo1 .members-container .members h3{
+    font-size: 30px;
+    font-family: sans-serif;
+    font-weight: bolder;
+    color: rgb(96, 96, 96);
+}
+
+.section-2 .localbusiness-container .localbusiness-logo1 .members-container .members p{
+    line-height: 25px;
+    font-size: 13px;
+    font-family: sans-serif;
+    color: grey;
+    font-weight: lighter;
+    letter-spacing: 1px;
+}
+
+.section-2 .localbusiness-container .localbusiness-logo1 .event-bookings-container{
+    display: flex;
+    margin: 0px 0px 40px 0px;
+}
+
+.section-2 .localbusiness-container .localbusiness-logo1 .event-bookings-container img{
+    width: 50px;
+    height: 45px;
+    margin: 0px 20px 0px 0px;    
+}
+
+.section-2 .localbusiness-container .localbusiness-logo1 .event-bookings-container .event-bookings h3{
+    font-size: 30px;
+    font-family: sans-serif;
+    font-weight: bolder;
+    color: rgb(96, 96, 96);
+}
+
+.section-2 .localbusiness-container .localbusiness-logo1 .event-bookings-container .event-bookings p{
+    line-height: 25px;
+    font-size: 13px;
+    font-family: sans-serif;
+    color: grey;
+    font-weight: lighter;
+    letter-spacing: 1px;
+}
+
+.section-2 .localbusiness-container .localbusiness-logo2 .clubs-container{
+    display: flex;
+    margin: 0px 0px 40px 0px;
+}
+
+.section-2 .localbusiness-container .localbusiness-logo2 .clubs-container img{
+    width: 50px;
+    height: 45px;
+    margin: 0px 20px 0px 0px;
+}
+
+.section-2 .localbusiness-container .localbusiness-logo2 .clubs-container .clubs h3{
+    font-size: 30px;
+    font-family: sans-serif;
+    font-weight: bolder;
+    color: rgb(96, 96, 96);
+}
+
+.section-2 .localbusiness-container .localbusiness-logo2 .clubs-container .clubs p{
+    line-height: 25px;
+    font-size: 13px;
+    font-family: sans-serif;
+    color: grey;
+    font-weight: lighter;
+    letter-spacing: 1px;
+}
+
+.section-2 .localbusiness-container .localbusiness-logo2 .payments-container{
+    display: flex;
+    margin: 0px 0px 40px 0px;
+}
+
+.section-2 .localbusiness-container .localbusiness-logo2 .payments-container img{
+    width: 50px;
+    height: 45px;
+    margin: 0px 20px 0px 0px;
+}
+
+.section-2 .localbusiness-container .localbusiness-logo2 .payments-container .payments h3{
+    font-size: 30px;
+    font-family: sans-serif;
+    font-weight: bolder;
+    color: rgb(96, 96, 96);
+}
+
+.section-2 .localbusiness-container .localbusiness-logo2 .payments-container .payments p{
+    line-height: 25px;
+    font-size: 13px;
+    font-family: sans-serif;
+    color: grey;
+    font-weight: lighter;
+    letter-spacing: 1px;    
+}
+
+.how-to-design-container{
+    display: flex;
+}
+
+.how-to-design-container .how-to-design{
+    margin: 0px 0px 0px 60px;
+}
+
+.how-to-design-container .how-to-design h2{
+    margin: 50px 0px 0px 0px;
+    font-size: 31px;
+    font-family: sans-serif;
+    color: rgb(96, 96, 96);
+    font-weight: 550;
+    letter-spacing: 0.7px;
+}
+
+.how-to-design-container .how-to-design p{
+    font-size: 14px;
+    font-family: sans-serif;
+    color: grey;
+    font-weight: lighter;
+    word-spacing: 0.5px;
+    margin: 12px 0px 0px 0px;
+    letter-spacing: 0.7px;
+}
+
+.how-to-design-container .how-to-design button{
+    margin: 35px 0px 0px 0px;
+    width: 140px;
+    height: 50px;
+    background-color: #4CAF4F;
+    border: none;
+    color: white;
+    border-radius: 5px;
+    font-weight: lighter;
+    letter-spacing: 1px;
+    font-size: 16px;
+}
+
+.how-to-design-container .how-to-design-logo img {
+    width: 400px;
+    margin: 50px 15px 40px 120px;
+}
+
+.section-4{
+    width: 100%;
+    height: 400px;
+    background-color: #F5F7FA;
+    padding: 50px 80px;
+}
+
+.section-4 .section-4-container{
+    display: flex;
+}
+
+.section-4 .section-4-container .section-4-pic img{
+    width: 300px;
+    margin: 20px 15px 0px 0px;
+}
+
+.section-4 .section-4-container .section-4-content{
+    margin: 0px 0px 0px 60px;
+}
+
+.section-4 .section-4-container .section-4-content .section-4-wordings{
+    font-size: 14px;
+    font-family: sans-serif;
+    color: grey;
+    font-weight: lighter;
+    word-spacing: 0.5px;
+    margin: 12px 0px 0px 0px;
+    letter-spacing: 0.7px;
+}
+
+.section-4 .section-4-container .section-4-content h3{
+    color: #4CAF4F;
+    line-height: 50px;
+}
+
+.section-4 .section-4-container .section-4-content .section-4-words{
+    color: grey;
+    word-spacing: 2px;
+}
+
+.section-4 .section-4-container .section-4-content .section-4-pics{
+    display: flex;
+    flex-direction: row;
+    margin: 30px 0px;
+    justify-content: space-between;
+}
+
+.section-4 .section-4-container .section-4-content .section-4-pics img{
+    width: 50px;
+}
+
+.section-5 .section-5-container .section-5-content{
+      text-align: center;
+}
+
+.section-5 .section-5-container .section-5-content h2{
+    margin: 60px 0px 10px 0px;
+    font-size: 2rem;
+    font-family: sans-serif;
+    color: rgb(96, 96, 96);
+    font-weight: 550;
+    letter-spacing: 0.7px;
+}
+
+.section-5 .section-5-container .section-5-content p{
+    line-height: 18px;
+    text-align: center;
+    font-size: 14px;
+    font-family: sans-serif;
+    color: grey;
+    font-weight: lighter;
+}
+
+.section-5 .section-5-container .section-5-pics{
+    margin: 20px 0px 70px 0px;
+    display: flex;
+    justify-content: center;
+    gap: 24px;
+}
+
+.section-5 .section-5-container .section-5-pics img{
+    width: 350px;
+    height: auto;
+}
+
+.section-6{
+    width: 100%;
+    height: 270px;
+    background-color: #F5F7FA;
+    padding: 50px 80px;
+}
+
+.section-6 .section-6-container{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.section-6 h1{
+    font-size: 3.5rem;
+    font-family: sans-serif;
+    font-weight: 550;
+    letter-spacing: 0.7px;
+}
+
+.section-6-button{
+    width: max-content;
+    background-color: #4CAF4F;
+    color: white;
+    padding: 12px 24px;
+    border: none;
+    border-radius: 4px;
+    margin-top: 20px;
+}
+
+.footer {
+    background-color: #263238;
+    color: white;
+    padding: 80px 0px;
+    font-family: sans-serif;
+}
+
+.footer-content {
+    width: 1100px;
+    margin: 0 auto;
+    text-align: left;
+}
+
+.footer-1, .footer-2, .footer-4 {
+    display: inline-block;
+    vertical-align: top;
+    margin-right: -4px;
+}
+
+.footer-1 { 
+    width: 35%; 
+}
+
+.footer-2 { 
+    width: 20%; 
+}
+
+.footer-4 { 
+    width: 25%; 
+}
+
+.footer-1-logo {
+    width: 30px;
+    vertical-align: middle;
+}
+
+.footer-1-nexcent {
+    font-size: 28px;
+    font-weight: 700;
+    vertical-align: middle;
+    margin-left: 8px;
+}
+
+.footer-1-copyright-container {
+    margin: 30px 0px;
+}
+
+.footer-1-copyright-content {
+    font-size: 14px;
+    margin: 5px 0px;
+}
+
+.footer-1-social-content {
+    width: 24px;
+    margin-right: 15px;
+}
+
+.footer-2-company {
+    display: block;
+    font-size: 20px;
+    font-weight: 600;
+    margin-bottom: 24px;
+}
+
+.footer-2-list-items {
+    display: block;
+    font-size: 14px;
+    margin-bottom: 12px;
+}
+
+.footer-4-box {
+    background-color: #515B60;
+    border-radius: 8px;
+    padding: 12px 15px;
+    display: inline-block;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.footer-4-box-text {
+    font-size: 14px;
+    text-align: start;
+}
